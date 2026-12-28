@@ -17,7 +17,8 @@ Read and search the list on the site: [sumonta056.github.io/awesome-web-dev-reso
 | [07 Backend and Deployment](07-backend-and-deployment/README.md) | Databases, mock data, bKash payment, hosting |
 | [08 Performance and SEO](08-performance-and-seo/README.md) | Page speed, SEO checklist, render checks, unused packages |
 | [09 Git, Editor and Terminal](09-git-editor-terminal/README.md) | Commit messages, GitHub profiles, VS Code, LaTeX, command-line tools |
-| [10 AI, Notion and More](10-ai-notion-and-more/README.md) | AI tools, web crawlers, Notion widgets and icons, audio, email signatures, articles |
+| [10 AI, Notion and More](10-ai-notion-and-more/README.md) | AI tools, web crawlers, Notion widgets and icons, file sharing, learning, articles |
+| [11 Troubleshooting](11-troubleshooting/README.md) | Fixes for React, VS Code, MySQL, MongoDB Atlas and Windows |
 
 ## How to use this list
 

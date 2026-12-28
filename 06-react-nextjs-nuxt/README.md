@@ -11,6 +11,7 @@
 - [Optimize Next.js Web Apps](https://www.freecodecamp.org/news/optimize-nextjs-web-apps-for-better-performance/) - Performance guide by freeCodeCamp.
 - [10 Next.js Performance Tips](https://www.thecampuscoders.com/blogs/10-next-js-performance-tips) - Lessons from real client projects.
 - [next-lens](https://github.com/1weiho/next-lens) - Command-line tool that scans the routes of a Next.js project.
+- [Preview a Next.js App on a Mobile Device](https://dev.to/timreach/how-to-preview-a-nextjs-app-on-a-mobile-device-lf6) - How to open your local app on a phone.
 
 ### Make Next.js development faster
 
