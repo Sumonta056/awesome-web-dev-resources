@@ -6,7 +6,11 @@ A public list of web development links. The markdown files are the only source. 
 
 - `README.md`: the home page and the table of contents.
 - `NN-topic/README.md`: one topic for each folder. The H1 is the name in the site sidebar.
-- `.vitepress/config.mjs`: the site configuration. It finds the topic folders automatically.
+- `.vitepress/config.mjs`: the site configuration.
+- `.vitepress/topics.mjs`: finds the topic folders automatically.
+- `.vitepress/icons.mjs`: the icon and color hue of each topic, and the icon of each link. The build stops on a wrong icon name.
+- `.vitepress/resources.mjs`: turns the markdown link lists into designed rows, and the `README.md` table into the topic index.
+- `.vitepress/theme/style.css`: the fonts, colors and layout. Topic colors come from `--topic-hue`.
 - `scripts/check-links.mjs`: checks format, duplicates, tracking codes and local links.
 - `.github/workflows/deploy.yml`: builds each pull request, and deploys each push to `main`.
 
@@ -18,7 +22,7 @@ A public list of web development links. The markdown files are the only source. 
 - Open the page before you describe it. Do not guess what a link does.
 - Do not add referral links, or links that need a private account.
 - Do not add personal notes or private Notion pages.
-- When you add a folder, also add a row to the table in `README.md`.
+- When you add a folder, also add a row to the table in `README.md`, and an icon and a hue in `.vitepress/icons.mjs`.
 
 ## Writing style
 
