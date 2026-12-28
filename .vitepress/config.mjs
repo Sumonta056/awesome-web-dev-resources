@@ -32,7 +32,7 @@ export default defineConfig({
   description: 'A hand-picked list of tools, libraries, templates, articles and videos for web developers.',
   base: '/awesome-web-dev-resources/',
   cleanUrls: true,
-  srcExclude: ['CLAUDE.md', '.claude/**'],
+  srcExclude: ['CLAUDE.md', 'draft.md', '.claude/**'],
   rewrites: {
     'README.md': 'index.md',
     ':folder/README.md': ':folder/index.md',

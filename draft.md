@@ -1,7 +1,0 @@
-- [https://notionicons.so/](https://notionicons.so/)
-- [https://www.myinstants.com/en/index/us/](https://www.myinstants.com/en/index/us/)
-- Email Signature : [Free email signature generator with 100+ pro templates](https://www.mail-signatures.com/signature-generator/?v=July2024#/company-data)
-- Upscale Image : [CodeFormer by sczhou - AI Face Restoration Model](https://replicate.com/sczhou/codeformer)
-- Remove Water Marker Image : [https://www.watermarkremover.io/](https://www.watermarkremover.io/)
-- [Beautiful Notion-style illustrations - Notioly](https://notioly.com/#0)
-- [https://www.pinterest.com/chrisnotion/notion-covers/?invite_code=42a2c9b627f5448b82ac208fd10eef1d&sender=952722633579858207](https://www.pinterest.com/chrisnotion/notion-covers/?invite_code=42a2c9b627f5448b82ac208fd10eef1d&sender=952722633579858207)
