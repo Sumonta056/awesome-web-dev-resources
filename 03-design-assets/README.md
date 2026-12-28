@@ -29,5 +29,8 @@
 - [Add Google Fonts in Tailwind CSS](https://youtu.be/-s2M459D_PA) - Video for React and Next.js by Being Noted.
 - [Bangla fonts for websites](https://github.com/yeasin2002/Stack-Unboxed/blob/main/src/fonts/bengali.fonts.ts) - Font setup file from Stack-Unboxed.
 - [English fonts for websites](https://github.com/yeasin2002/Stack-Unboxed/blob/main/src/fonts/english.fonts.tsx) - Font setup file from Stack-Unboxed.
+- [Nerd Fonts](https://www.nerdfonts.com/) - Developer fonts with extra icons for the terminal and the editor.
+- [Noto Fonts](https://fonts.google.com/noto) - Google font family that supports many languages.
+- [Libre Foundries](https://gitlab.com/raphaelbastide/libre-foundries) - List of open source font foundries.
 
 [Back to contents](../README.md)

@@ -6,6 +6,11 @@
 - [LlamaOCR](https://llamaocr.com/) - Converts images of documents to Markdown.
 - [MiniMax](https://www.minimax.io/) - AI tools for images and video.
 - [AnyCrawl](https://github.com/any4ai/AnyCrawl) - Crawler that turns websites into data for large language models.
+- [prompts.chat](https://prompts.chat/) - Community collection of AI prompts. Its old name is Awesome ChatGPT Prompts.
+- [InvokeAI](https://github.com/invoke-ai/InvokeAI) - Creative app for image generation models.
+- [ControlNet](https://github.com/lllyasviel/ControlNet) - Adds extra control to image diffusion models.
+- [TextGen](https://github.com/oobabooga/textgen) - Desktop app that runs language models on your computer. Its old name is text-generation-webui.
+- [FastChat](https://github.com/lm-sys/FastChat) - Platform to train, serve and evaluate large language models.
 
 ## Notion widgets
 
@@ -29,6 +34,21 @@
 ## Email
 
 - [Mail Signatures](https://www.mail-signatures.com/signature-generator/) - Free generator for email signatures in Outlook, Gmail and Apple Mail.
+
+## Files and privacy
+
+- [LocalSend](https://localsend.org/) - Open source app that shares files with devices near you.
+- [PairDrop](https://pairdrop.net/) - Transfers files between devices in the browser, without a signup.
+- [File Converter](https://file-converter.io/) - Converts and compresses files from the Windows Explorer menu.
+- [Awesome Privacy](https://awesomeprivacy.org/) - List of services and apps that respect your privacy.
+
+## Learning and career
+
+- [Developer Roadmaps](https://roadmap.sh/) - Interactive roadmaps and guides for developer careers.
+- [Free Programming Books](https://ebookfoundation.github.io/free-programming-books/) - Large list of free programming books.
+- [Coding Interview University](https://github.com/jwasham/coding-interview-university) - Complete computer science study plan for software engineers.
+- [Developer Portfolios](https://github.com/emmabostian/developer-portfolios) - Portfolio sites for inspiration.
+- [Awesome](https://github.com/sindresorhus/awesome) - The main list of awesome lists.
 
 ## Articles
 

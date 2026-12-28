@@ -14,6 +14,7 @@
 
 - [VS Code Themes](https://vscodethemes.com/) - Search and preview themes.
 - [Awesome Copilot](https://github.com/github/awesome-copilot) - Community instructions, agents and skills for GitHub Copilot.
+- [Install Fira Code in VS Code](https://www.dhairyashah.dev/posts/how-to-install-fira-code-font-in-visual-studio-code/) - Guide for the Fira Code font.
 - Open a browser in VS Code: press `Ctrl + Shift + P`, then select **Simple Browser**.
 
 ## LaTeX
@@ -25,12 +26,15 @@
 - [zoxide](https://github.com/ajeetdsouza/zoxide) - Smarter `cd` command that remembers the directories you use most.
 - [fzf](https://github.com/junegunn/fzf) - Command-line fuzzy finder. See also this [video](https://youtu.be/fnMajPIe_uU).
 - [ripgrep](https://github.com/BurntSushi/ripgrep) - Text search that respects `.gitignore`.
+- [jq](https://jqlang.org/) - Command-line tool that filters and changes JSON data.
+- [Oh My Posh](https://ohmyposh.dev/) - Prompt theme engine for each shell.
 - [10 CLI Apps That Improve Terminal Work](https://youtu.be/EJ6uvqhKR4M) - Video by Dreams of Code.
 
 ### Windows Terminal
 
 - [Customize Windows Terminal and PowerShell](https://hamidmosalla.com/2022/12/26/how-to-customize-windows-terminal-and-powershell-using-fzf-neovim-and-beautify-it-with-oh-my-posh/) - Guide with fzf, Neovim and Oh My Posh.
 - [Windows Terminal with Auto Suggestion](https://youtu.be/7ivIgoF1BM8) - Oh My Posh video by Pritimoy Paul.
+- [My Ultimate PowerShell Prompt](https://www.hanselman.com/blog/my-ultimate-powershell-prompt-with-oh-my-posh-and-the-windows-terminal) - Oh My Posh guide by Scott Hanselman.
 - [My PowerShell setup file](https://gist.github.com/Sumonta056/9613c4d0ef0f1eb1d525cbff67d4a696) - Setup with zoxide, fzf and auto completion.
 
 [Back to contents](../README.md)
