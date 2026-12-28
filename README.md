@@ -24,7 +24,7 @@ Read and search the list on the site: [sumonta056.github.io/awesome-web-dev-reso
 
 1. Open the folder for your topic.
 2. Read the short description next to each link.
-3. To search all folders, use the search box at the top of the GitHub page.
+3. To search all topics, use the search box at the top of the page.
 
 ## Contributing
 

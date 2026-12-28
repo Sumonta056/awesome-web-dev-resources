@@ -15,6 +15,9 @@
     "check:online": "node scripts/check-links.mjs --online"
   },
   "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "5.3.2",
+    "@fontsource-variable/figtree": "5.3.1",
+    "@iconify-json/lucide": "1.2.167",
     "vitepress": "1.6.4"
   },
   "overrides": {
