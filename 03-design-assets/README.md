@@ -7,6 +7,12 @@
 - [Storyset](https://storyset.com/) - Free illustrations that you can customize and animate.
 - [PNG Maker](https://pngmaker.io/) - Converts text to PNG images with a transparent background.
 - [Cool GIFs for GitHub](https://anmol-baranwal.github.io/Cool-GIFs-For-GitHub/#/) - Coding GIFs for your README files.
+- [Notioly](https://notioly.com/) - Notion-style illustrations that you can edit. The full set is paid, and a test pack is free.
+
+## Image tools
+
+- [CodeFormer](https://replicate.com/sczhou/codeformer) - Restores faces in old photos and AI images. The license does not allow commercial use, and each run has a small cost.
+- [Watermark Remover](https://www.watermarkremover.io/) - Removes watermarks from images. Use it only for images that you own.
 
 ## Icons, badges and logos
 
